@@ -1,0 +1,13 @@
+{
+  "ingredientPattern": "BFB,RPR,BGB",
+  "ingredients": {
+    "B": { "type": "item",  "code": "game:metalplate-*", "allowedVariants": ["tinbronze", "bismuthbronze", "blackbronze"], "quantity": 1 },
+    "R": { "type": "item",  "code": "game:metalplate-brass", "quantity": 1 },
+    "F": { "type": "item",  "code": "game:jonasframes-*", "quantity": 1 },
+    "P": { "type": "item",  "code": "game:jonasparts-*", "quantity": 1 },
+    "G": { "type": "block", "code": "game:glass-quartz", "quantity": 1 }
+  },
+  "width": 3,
+  "height": 3,
+  "output": { "type": "item", "code": "temporalaspectloom:chronopillar", "quantity": 1 }
+}

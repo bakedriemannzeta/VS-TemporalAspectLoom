@@ -1,0 +1,14 @@
+{
+    "type":  "code",
+    "modid":  "temporalaspectloom",
+    "name":  "Temporal Aspect Loom",
+    "authors":  [
+                    "BakedRiemannZeta"
+                ],
+    "description":  "Adds the craftable Temporal Aspect Loom (built from a Quartz Resonance Shroud and Chronometric Control Pillar), a Jonas clockwork multiblock that consumes a Temporal Gear to reopen character and class selection in Survival with optional 10% cumulative xSkills temporal drift.",
+    "version":  "1.0.0",
+    "side":  "Universal",
+    "dependencies":  {
+                         "game":  "1.22.0"
+                     }
+}

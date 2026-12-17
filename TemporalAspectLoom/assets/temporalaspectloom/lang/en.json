@@ -1,0 +1,34 @@
+{
+  "block-aspectloom-*": "Temporal Aspect Loom",
+  "block-aspectloom-idle-north": "Temporal Aspect Loom",
+  "item-resonanceshroud": "Quartz Resonance Shroud",
+  "item-chronopillar": "Chronometric Control Pillar",
+
+  "aspectloom-handbooktitle-construct": "Assembly",
+  "aspectloom-handbooktext-construct": "Assembled from a <a href=\"handbook://item-temporalaspectloom:chronopillar\">Chronometric Control Pillar</a> and a <a href=\"handbook://item-temporalaspectloom:resonanceshroud\">Quartz Resonance Shroud</a>. See the <a href=\"handbook://temporalaspectloom:aspectloom-guide\">Temporal Aspect Loom Guide</a> for full instructions.",
+  "aspectloom-handbooktitle-use": "Operation and Temporal Drift",
+  "aspectloom-handbooktext-use": "Insert a <a href=\"handbook://item-game:gear-temporal\">Temporal Gear</a> into the pillar's brass gear slot to awaken the loom. Step onto the glowing disc inside the quartz shroud to weave a new aspect (class and appearance). Confirming the shift burns the gear into a <a href=\"handbook://item-game:gear-rusty\">Rusty Gear</a> and sheds 10% of your cumulative skill experience to temporal drift, which may de-level skills and unlearn perks you no longer qualify for. Canceling or pressing the copper <strong>Stop / Eject</strong> button disarms the loom and returns the Temporal Gear unharmed.",
+
+  "resonanceshroud-handbooktitle-construct": "Assembly",
+  "resonanceshroud-handbooktext-construct": "A sixteen-faceted quartz glass enclosure bound in brass support rings and crowned with a bronze halo. Combine with a <a href=\"handbook://item-temporalaspectloom:chronopillar\">Chronometric Control Pillar</a> in the crafting grid to assemble a <a href=\"handbook://block-temporalaspectloom:aspectloom-idle-north\">Temporal Aspect Loom</a>.",
+
+  "chronopillar-handbooktitle-construct": "Assembly",
+  "chronopillar-handbooktext-construct": "A bronze Jonas chronometric column housing a brass gear receptacle, illuminated tuning dial, and copper Stop/Eject switch. Combine with a <a href=\"handbook://item-temporalaspectloom:resonanceshroud\">Quartz Resonance Shroud</a> in the crafting grid to assemble a <a href=\"handbook://block-temporalaspectloom:aspectloom-idle-north\">Temporal Aspect Loom</a>.",
+
+  "guide-aspectloom-title": "Temporal Aspect Loom",
+  "guide-aspectloom-text": "<strong>Temporal Aspect Loom</strong><br><br>Built from salvaged Jonas clockwork and resonant quartz glass, the <a href=\"handbook://block-temporalaspectloom:aspectloom-idle-north\">Temporal Aspect Loom</a> lets a traveler unspool their current timeline thread and weave another aspect (character class and appearance) in its place.<br><br><strong>Construction (3-Step Assembly)</strong><br>1. Craft a <a href=\"handbook://item-temporalaspectloom:resonanceshroud\">Quartz Resonance Shroud</a> using <a href=\"handbook://block-game:glass-quartz\">Quartz Glass</a>, <a href=\"handbook://item-game:metalplate-brass\">Brass Plates</a>, <a href=\"handbook://item-game:metalplate-tinbronze\">Bronze Plates</a> (tin, bismuth, or black bronze), and any Jonas Part.<br>2. Craft a <a href=\"handbook://item-temporalaspectloom:chronopillar\">Chronometric Control Pillar</a> using Bronze Plates, Brass Plates, Quartz Glass, any Jonas Frame, and any Jonas Part.<br>3. Combine the <a href=\"handbook://item-temporalaspectloom:chronopillar\">Chronometric Control Pillar</a> and <a href=\"handbook://item-temporalaspectloom:resonanceshroud\">Quartz Resonance Shroud</a> anywhere in the crafting grid to assemble the <a href=\"handbook://block-temporalaspectloom:aspectloom-idle-north\">Temporal Aspect Loom</a>.<br><br><strong>Placement and Operation</strong><br>The loom occupies a 2x2x1 footprint and faces you when placed. Hold a <a href=\"handbook://item-game:gear-temporal\">Temporal Gear</a> and right-click the Chronometric Control Pillar to lock it into the brass receptacle. The tuning dial and floor disc will ignite with cyan light.<br><br>Step onto the illuminated disc inside the Quartz Resonance Shroud to open character selection and weave your new aspect. Confirming your changes drains the Temporal Gear into a spent <a href=\"handbook://item-game:gear-rusty\">Rusty Gear</a> and ejects it in front of the pillar.<br><br><strong>Aborting and Safety</strong><br>If you change your mind before stepping onto the disc, aim at the copper <strong>Stop / Eject</strong> button on the pillar and right-click to disarm the loom and retrieve your Temporal Gear. Pressing <strong>Esc</strong> to cancel character selection also aborts the weave, returns your Temporal Gear, and leaves your skills untouched.<br><br><strong>Temporal Drift (xSkills)</strong><br>When xSkills is present, confirming a timeline weave claims <strong>10% of your total cumulative skill experience</strong> across all skills. Skills whose experience drops below a level threshold will de-level, losing one skill point per level lost and unlearning perks you no longer qualify for (with points refunded for any dependent perks invalidated in the cascade).",
+
+  "interact-insert-gear": "Insert Temporal Gear",
+  "interact-eject-button": "Stop / Eject Temporal Gear",
+
+  "msg-need-temporal-gear": "Insert a Temporal Gear into the Chronometric Control Pillar to awaken the loom.",
+  "msg-already-armed": "The loom is already awakened. Press the copper Stop/Eject button to retrieve the Temporal Gear.",
+  "msg-in-use": "The Temporal Aspect Loom is currently weaving another timeline.",
+  "msg-not-owner": "This loom is currently attuned to another traveler.",
+  "msg-armed": "Temporal Gear locked in. Step inside the Quartz Resonance Shroud to reweave your aspect.",
+  "msg-ejected": "Temporal Gear ejected. The loom falls silent.",
+  "msg-canceled": "Recalibration aborted. Temporal Gear returned; no memories were lost.",
+  "msg-xskills-penalty": "Timeline rewoven. Temporal drift claimed 10% of your cumulative skill experience.",
+  "msg-xskills-perks-lost": "Temporal drift unraveled memories: {0}",
+  "msg-xskills-points-refunded": "Reclaimed skill points from severed perks: {0}"
+}

@@ -1,0 +1,11 @@
+{
+  "ingredientPattern": "CT",
+  "ingredients": {
+    "C": { "type": "item", "code": "temporalaspectloom:chronopillar", "quantity": 1 },
+    "T": { "type": "item", "code": "temporalaspectloom:resonanceshroud", "quantity": 1 }
+  },
+  "width": 2,
+  "height": 1,
+  "shapeless": true,
+  "output": { "type": "block", "code": "temporalaspectloom:aspectloom-idle-north", "quantity": 1 }
+}

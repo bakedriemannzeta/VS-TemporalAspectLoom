@@ -1,0 +1,1025 @@
+{
+    "editor":  {
+                   "allAngles":  false,
+                   "entityTextureMode":  false
+               },
+    "textureWidth":  16,
+    "textureHeight":  16,
+    "textures":  {
+                     "bronze":  "game:block/metal/plate/tinbronze",
+                     "bronzedark":  "game:block/metal/plate/bismuthbronze",
+                     "brass":  "game:block/metal/plate/brass",
+                     "temporalglow":  "game:block/machine/statictranslocator/rustyglow",
+                     "rustygear":  "game:block/metal/plate/iron",
+                     "redbutton":  "game:block/metal/plate/copper"
+                 },
+    "elements":  [
+                     {
+                         "name":  "ControlDialPivot",
+                         "from":  [
+                                      3.3,
+                                      20.1,
+                                      1.8
+                                  ],
+                         "to":  [
+                                    7.3,
+                                    24.1,
+                                    2.7
+                                ],
+                         "rotationOrigin":  [
+                                                5.3,
+                                                22.1,
+                                                2.25
+                                            ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#brass",
+                                                     "uv":  [
+                                                                0.0,
+                                                                0.0,
+                                                                8.0,
+                                                                8.0
+                                                            ]
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#bronze",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               8.0
+                                                           ]
+                                                },
+                                       "west":  {
+                                                    "texture":  "#bronze",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               8.0
+                                                           ]
+                                                },
+                                       "up":  {
+                                                  "texture":  "#bronze",
+                                                  "uv":  [
+                                                             0.0,
+                                                             0.0,
+                                                             8.0,
+                                                             2.0
+                                                         ]
+                                              },
+                                       "down":  {
+                                                    "texture":  "#bronze",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               8.0,
+                                                               2.0
+                                                           ]
+                                                }
+                                   },
+                         "children":  [
+                                          {
+                                              "name":  "DialCenterHub",
+                                              "from":  [
+                                                           1.4,
+                                                           1.4,
+                                                           -0.35
+                                                       ],
+                                              "to":  [
+                                                         2.6,
+                                                         2.6,
+                                                         0.05
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#bronzedark",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     2.0,
+                                                                                     2.0
+                                                                                 ]
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#bronzedark",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#bronzedark",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#bronzedark",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  2.0,
+                                                                                  1.0
+                                                                              ]
+                                                                   },
+                                                            "down":  {
+                                                                         "texture":  "#bronzedark",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    1.0
+                                                                                ]
+                                                                     }
+                                                        }
+                                          },
+                                          {
+                                              "name":  "DialNeedleIdle",
+                                              "from":  [
+                                                           1.7,
+                                                           2.0,
+                                                           -0.4
+                                                       ],
+                                              "to":  [
+                                                         2.3,
+                                                         3.8,
+                                                         0.05
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#bronzedark",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     2.0,
+                                                                                     4.0
+                                                                                 ]
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#bronzedark",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    4.0
+                                                                                ]
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#bronzedark",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    4.0
+                                                                                ]
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#bronzedark",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  2.0,
+                                                                                  1.0
+                                                                              ]
+                                                                   }
+                                                        }
+                                          }
+                                      ]
+                     },
+                     {
+                         "name":  "DialGlowFace",
+                         "from":  [
+                                      3.8,
+                                      20.6,
+                                      4.5
+                                  ],
+                         "to":  [
+                                    6.8,
+                                    23.6,
+                                    4.7
+                                ],
+                         "rotationOrigin":  [
+                                                5.3,
+                                                22.1,
+                                                4.6
+                                            ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#temporalglow",
+                                                     "uv":  [
+                                                                2.0,
+                                                                2.0,
+                                                                10.0,
+                                                                10.0
+                                                            ],
+                                                     "glow":  220
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               1.0,
+                                                               6.0
+                                                           ],
+                                                    "glow":  220
+                                                },
+                                       "west":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               1.0,
+                                                               6.0
+                                                           ],
+                                                    "glow":  220
+                                                },
+                                       "up":  {
+                                                  "texture":  "#temporalglow",
+                                                  "uv":  [
+                                                             0.0,
+                                                             0.0,
+                                                             6.0,
+                                                             1.0
+                                                         ],
+                                                  "glow":  220
+                                              },
+                                       "down":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               6.0,
+                                                               1.0
+                                                           ],
+                                                    "glow":  220
+                                                }
+                                   },
+                         "children":  [
+                                          {
+                                              "name":  "DialGlowNeedle",
+                                              "from":  [
+                                                           1.2,
+                                                           1.4,
+                                                           -0.35
+                                                       ],
+                                              "to":  [
+                                                         1.8,
+                                                         3.3,
+                                                         0.0
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#temporalglow",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     2.0,
+                                                                                     6.0
+                                                                                 ],
+                                                                          "glow":  255
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    6.0
+                                                                                ],
+                                                                         "glow":  255
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    1.0,
+                                                                                    6.0
+                                                                                ],
+                                                                         "glow":  255
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#temporalglow",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  2.0,
+                                                                                  1.0
+                                                                              ],
+                                                                       "glow":  255
+                                                                   }
+                                                        }
+                                          }
+                                      ]
+                     },
+                     {
+                         "name":  "TemporalGearPivot",
+                         "from":  [
+                                      9.8,
+                                      18.6,
+                                      4.4
+                                  ],
+                         "to":  [
+                                    12.8,
+                                    21.6,
+                                    5.2
+                                ],
+                         "rotationOrigin":  [
+                                                11.3,
+                                                20.1,
+                                                4.8
+                                            ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#temporalglow",
+                                                     "uv":  [
+                                                                0.0,
+                                                                0.0,
+                                                                6.0,
+                                                                6.0
+                                                            ],
+                                                     "glow":  220
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#temporalglow",
+                                                     "uv":  [
+                                                                0.0,
+                                                                0.0,
+                                                                6.0,
+                                                                6.0
+                                                            ],
+                                                     "glow":  220
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               6.0
+                                                           ],
+                                                    "glow":  220
+                                                },
+                                       "west":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               6.0
+                                                           ],
+                                                    "glow":  220
+                                                },
+                                       "up":  {
+                                                  "texture":  "#temporalglow",
+                                                  "uv":  [
+                                                             0.0,
+                                                             0.0,
+                                                             6.0,
+                                                             2.0
+                                                         ],
+                                                  "glow":  220
+                                              },
+                                       "down":  {
+                                                    "texture":  "#temporalglow",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               6.0,
+                                                               2.0
+                                                           ],
+                                                    "glow":  220
+                                                }
+                                   },
+                         "children":  [
+                                          {
+                                              "name":  "TemporalGearToothVert",
+                                              "from":  [
+                                                           1.0,
+                                                           -0.6,
+                                                           0.1
+                                                       ],
+                                              "to":  [
+                                                         2.0,
+                                                         3.6,
+                                                         0.7
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#temporalglow",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     2.0,
+                                                                                     8.0
+                                                                                 ],
+                                                                          "glow":  220
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    8.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    8.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#temporalglow",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  2.0,
+                                                                                  2.0
+                                                                              ],
+                                                                       "glow":  220
+                                                                   },
+                                                            "down":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     }
+                                                        }
+                                          },
+                                          {
+                                              "name":  "TemporalGearToothHoriz",
+                                              "from":  [
+                                                           -0.6,
+                                                           1.0,
+                                                           0.1
+                                                       ],
+                                              "to":  [
+                                                         3.6,
+                                                         2.0,
+                                                         0.7
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#temporalglow",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     8.0,
+                                                                                     2.0
+                                                                                 ],
+                                                                          "glow":  220
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#temporalglow",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  8.0,
+                                                                                  2.0
+                                                                              ],
+                                                                       "glow":  220
+                                                                   },
+                                                            "down":  {
+                                                                         "texture":  "#temporalglow",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    8.0,
+                                                                                    2.0
+                                                                                ],
+                                                                         "glow":  220
+                                                                     }
+                                                        }
+                                          }
+                                      ]
+                     },
+                     {
+                         "name":  "RustyGearPivot",
+                         "from":  [
+                                      9.8,
+                                      18.6,
+                                      4.4
+                                  ],
+                         "to":  [
+                                    12.8,
+                                    21.6,
+                                    5.2
+                                ],
+                         "rotationOrigin":  [
+                                                11.3,
+                                                20.1,
+                                                4.8
+                                            ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#rustygear",
+                                                     "uv":  [
+                                                                0.0,
+                                                                0.0,
+                                                                6.0,
+                                                                6.0
+                                                            ]
+                                                 },
+                                       "south":  {
+                                                     "texture":  "#rustygear",
+                                                     "uv":  [
+                                                                0.0,
+                                                                0.0,
+                                                                6.0,
+                                                                6.0
+                                                            ]
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#rustygear",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               6.0
+                                                           ]
+                                                },
+                                       "west":  {
+                                                    "texture":  "#rustygear",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               2.0,
+                                                               6.0
+                                                           ]
+                                                },
+                                       "up":  {
+                                                  "texture":  "#rustygear",
+                                                  "uv":  [
+                                                             0.0,
+                                                             0.0,
+                                                             6.0,
+                                                             2.0
+                                                         ]
+                                              },
+                                       "down":  {
+                                                    "texture":  "#rustygear",
+                                                    "uv":  [
+                                                               0.0,
+                                                               0.0,
+                                                               6.0,
+                                                               2.0
+                                                           ]
+                                                }
+                                   },
+                         "children":  [
+                                          {
+                                              "name":  "RustyGearToothVert",
+                                              "from":  [
+                                                           1.0,
+                                                           -0.6,
+                                                           0.1
+                                                       ],
+                                              "to":  [
+                                                         2.0,
+                                                         3.6,
+                                                         0.7
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#rustygear",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     2.0,
+                                                                                     8.0
+                                                                                 ]
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    8.0
+                                                                                ]
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    8.0
+                                                                                ]
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#rustygear",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  2.0,
+                                                                                  2.0
+                                                                              ]
+                                                                   },
+                                                            "down":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     }
+                                                        }
+                                          },
+                                          {
+                                              "name":  "RustyGearToothHoriz",
+                                              "from":  [
+                                                           -0.6,
+                                                           1.0,
+                                                           0.1
+                                                       ],
+                                              "to":  [
+                                                         3.6,
+                                                         2.0,
+                                                         0.7
+                                                     ],
+                                              "faces":  {
+                                                            "north":  {
+                                                                          "texture":  "#rustygear",
+                                                                          "uv":  [
+                                                                                     0.0,
+                                                                                     0.0,
+                                                                                     8.0,
+                                                                                     2.0
+                                                                                 ]
+                                                                      },
+                                                            "east":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     },
+                                                            "west":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    2.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     },
+                                                            "up":  {
+                                                                       "texture":  "#rustygear",
+                                                                       "uv":  [
+                                                                                  0.0,
+                                                                                  0.0,
+                                                                                  8.0,
+                                                                                  2.0
+                                                                              ]
+                                                                   },
+                                                            "down":  {
+                                                                         "texture":  "#rustygear",
+                                                                         "uv":  [
+                                                                                    0.0,
+                                                                                    0.0,
+                                                                                    8.0,
+                                                                                    2.0
+                                                                                ]
+                                                                     }
+                                                        }
+                                          }
+                                      ]
+                     },
+                     {
+                         "name":  "StopEjectButton",
+                         "from":  [
+                                      3.4,
+                                      16.7,
+                                      1.2
+                                  ],
+                         "to":  [
+                                    7.2,
+                                    18.8,
+                                    2.6
+                                ],
+                         "rotationOrigin":  [
+                                                5.3,
+                                                17.75,
+                                                1.9
+                                            ],
+                         "faces":  {
+                                       "north":  {
+                                                     "texture":  "#redbutton",
+                                                     "uv":  [
+                                                                3,
+                                                                4,
+                                                                10.6,
+                                                                8.2
+                                                            ]
+                                                 },
+                                       "east":  {
+                                                    "texture":  "#redbutton",
+                                                    "uv":  [
+                                                               2,
+                                                               4,
+                                                               4.8,
+                                                               8.2
+                                                           ]
+                                                },
+                                       "west":  {
+                                                    "texture":  "#redbutton",
+                                                    "uv":  [
+                                                               2,
+                                                               4,
+                                                               4.8,
+                                                               8.2
+                                                           ]
+                                                },
+                                       "up":  {
+                                                  "texture":  "#redbutton",
+                                                  "uv":  [
+                                                             3,
+                                                             2,
+                                                             10.6,
+                                                             4.8
+                                                         ]
+                                              },
+                                       "down":  {
+                                                    "texture":  "#redbutton",
+                                                    "uv":  [
+                                                               3,
+                                                               2,
+                                                               10.6,
+                                                               4.8
+                                                           ]
+                                                }
+                                   }
+                     }
+                 ],
+    "animations":  [
+                       {
+                           "name":  "idle",
+                           "code":  "idle",
+                           "quantityframes":  2,
+                           "onActivityStopped":  "Rewind",
+                           "onAnimationEnd":  "Repeat",
+                           "keyframes":  [
+                                             {
+                                                 "frame":  0,
+                                                 "elements":  {
+                                                                  "ControlDialPivot":  {
+                                                                                           "rotationX":  0.0,
+                                                                                           "rotationY":  0.0,
+                                                                                           "rotationZ":  0.0
+                                                                                       }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  1,
+                                                 "elements":  {
+                                                                  "ControlDialPivot":  {
+                                                                                           "rotationX":  0.0,
+                                                                                           "rotationY":  0.0,
+                                                                                           "rotationZ":  0.0
+                                                                                       }
+                                                              }
+                                             }
+                                         ]
+                       },
+                       {
+                           "name":  "dialspin",
+                           "code":  "dialspin",
+                           "quantityframes":  60,
+                           "onActivityStopped":  "Rewind",
+                           "onAnimationEnd":  "Repeat",
+                           "keyframes":  [
+                                             {
+                                                 "frame":  0,
+                                                 "elements":  {
+                                                                  "ControlDialPivot":  {
+                                                                                           "rotationX":  0.0,
+                                                                                           "rotationY":  0.0,
+                                                                                           "rotationZ":  0.0
+                                                                                       },
+                                                                  "DialGlowFace":  {
+                                                                                       "offsetX":  0.0,
+                                                                                       "offsetY":  0.0,
+                                                                                       "offsetZ":  -2.85,
+                                                                                       "rotationX":  0.0,
+                                                                                       "rotationY":  0.0,
+                                                                                       "rotationZ":  0.0
+                                                                                   }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  30,
+                                                 "elements":  {
+                                                                  "ControlDialPivot":  {
+                                                                                           "rotationX":  0.0,
+                                                                                           "rotationY":  0.0,
+                                                                                           "rotationZ":  180.0
+                                                                                       },
+                                                                  "DialGlowFace":  {
+                                                                                       "offsetX":  0.0,
+                                                                                       "offsetY":  0.0,
+                                                                                       "offsetZ":  -2.85,
+                                                                                       "rotationX":  0.0,
+                                                                                       "rotationY":  0.0,
+                                                                                       "rotationZ":  180.0
+                                                                                   }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  59,
+                                                 "elements":  {
+                                                                  "ControlDialPivot":  {
+                                                                                           "rotationX":  0.0,
+                                                                                           "rotationY":  0.0,
+                                                                                           "rotationZ":  354.0
+                                                                                       },
+                                                                  "DialGlowFace":  {
+                                                                                       "offsetX":  0.0,
+                                                                                       "offsetY":  0.0,
+                                                                                       "offsetZ":  -2.85,
+                                                                                       "rotationX":  0.0,
+                                                                                       "rotationY":  0.0,
+                                                                                       "rotationZ":  354.0
+                                                                                   }
+                                                              }
+                                             }
+                                         ]
+                       },
+                       {
+                           "name":  "hold_temporal",
+                           "code":  "hold_temporal",
+                           "quantityframes":  40,
+                           "onActivityStopped":  "Rewind",
+                           "onAnimationEnd":  "Repeat",
+                           "keyframes":  [
+                                             {
+                                                 "frame":  0,
+                                                 "elements":  {
+                                                                  "TemporalGearPivot":  {
+                                                                                            "offsetX":  0.0,
+                                                                                            "offsetY":  0.0,
+                                                                                            "offsetZ":  -2.4,
+                                                                                            "rotationX":  0.0,
+                                                                                            "rotationY":  0.0,
+                                                                                            "rotationZ":  0.0
+                                                                                        }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  20,
+                                                 "elements":  {
+                                                                  "TemporalGearPivot":  {
+                                                                                            "offsetX":  0.0,
+                                                                                            "offsetY":  0.0,
+                                                                                            "offsetZ":  -2.4,
+                                                                                            "rotationX":  0.0,
+                                                                                            "rotationY":  0.0,
+                                                                                            "rotationZ":  180.0
+                                                                                        }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  39,
+                                                 "elements":  {
+                                                                  "TemporalGearPivot":  {
+                                                                                            "offsetX":  0.0,
+                                                                                            "offsetY":  0.0,
+                                                                                            "offsetZ":  -2.4,
+                                                                                            "rotationX":  0.0,
+                                                                                            "rotationY":  0.0,
+                                                                                            "rotationZ":  351.0
+                                                                                        }
+                                                              }
+                                             }
+                                         ]
+                       },
+                       {
+                           "name":  "hold_rusty",
+                           "code":  "hold_rusty",
+                           "quantityframes":  20,
+                           "onActivityStopped":  "Rewind",
+                           "onAnimationEnd":  "Hold",
+                           "keyframes":  [
+                                             {
+                                                 "frame":  0,
+                                                 "elements":  {
+                                                                  "RustyGearPivot":  {
+                                                                                         "offsetX":  0.0,
+                                                                                         "offsetY":  0.0,
+                                                                                         "offsetZ":  -1.4,
+                                                                                         "rotationX":  0.0,
+                                                                                         "rotationY":  0.0,
+                                                                                         "rotationZ":  0.0
+                                                                                     }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  10,
+                                                 "elements":  {
+                                                                  "RustyGearPivot":  {
+                                                                                         "offsetX":  0.0,
+                                                                                         "offsetY":  0.0,
+                                                                                         "offsetZ":  -2.4,
+                                                                                         "rotationX":  0.0,
+                                                                                         "rotationY":  0.0,
+                                                                                         "rotationZ":  25.0
+                                                                                     }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  19,
+                                                 "elements":  {
+                                                                  "RustyGearPivot":  {
+                                                                                         "offsetX":  0.0,
+                                                                                         "offsetY":  0.0,
+                                                                                         "offsetZ":  -2.4,
+                                                                                         "rotationX":  0.0,
+                                                                                         "rotationY":  0.0,
+                                                                                         "rotationZ":  25.0
+                                                                                     }
+                                                              }
+                                             }
+                                         ]
+                       },
+                       {
+                           "name":  "press_eject",
+                           "code":  "press_eject",
+                           "quantityframes":  18,
+                           "onActivityStopped":  "Rewind",
+                           "onAnimationEnd":  "Stop",
+                           "keyframes":  [
+                                             {
+                                                 "frame":  0,
+                                                 "elements":  {
+                                                                  "StopEjectButton":  {
+                                                                                          "offsetX":  0.0,
+                                                                                          "offsetY":  0.0,
+                                                                                          "offsetZ":  0.0
+                                                                                      }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  6,
+                                                 "elements":  {
+                                                                  "StopEjectButton":  {
+                                                                                          "offsetX":  0.0,
+                                                                                          "offsetY":  0.0,
+                                                                                          "offsetZ":  0.85
+                                                                                      }
+                                                              }
+                                             },
+                                             {
+                                                 "frame":  17,
+                                                 "elements":  {
+                                                                  "StopEjectButton":  {
+                                                                                          "offsetX":  0.0,
+                                                                                          "offsetY":  0.0,
+                                                                                          "offsetZ":  0.0
+                                                                                      }
+                                                              }
+                                             }
+                                         ]
+                       }
+                   ]
+}

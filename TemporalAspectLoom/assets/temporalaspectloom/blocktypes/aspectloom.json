@@ -1,0 +1,323 @@
+{
+    "code":  "aspectloom",
+    "class":  "BlockAspectLoom",
+    "entityClass":  "BEAspectLoom",
+    "entityBehaviors":  [
+                            {
+                                "name":  "Animatable"
+                            }
+                        ],
+    "variantgroups":  [
+                          {
+                              "code":  "state",
+                              "states":  [
+                                             "idle",
+                                             "armed"
+                                         ]
+                          },
+                          {
+                              "code":  "side",
+                              "loadFromProperties":  "abstract/horizontalorientation"
+                          }
+                      ],
+    "attributesByType":  {
+                             "*-idle-north":  {
+                                                  "handbook":  {
+                                                                   "include":  true,
+                                                                   "extraSections":  [
+                                                                                         {
+                                                                                             "title":  "temporalaspectloom:aspectloom-handbooktitle-construct",
+                                                                                             "text":  "temporalaspectloom:aspectloom-handbooktext-construct"
+                                                                                         },
+                                                                                         {
+                                                                                             "title":  "temporalaspectloom:aspectloom-handbooktitle-use",
+                                                                                             "text":  "temporalaspectloom:aspectloom-handbooktext-use"
+                                                                                         }
+                                                                                     ]
+                                                               }
+                                              },
+                             "*":  {
+                                       "handbook":  {
+                                                        "exclude":  true
+                                                    }
+                                   }
+                         },
+    "behaviorsByType":  {
+                            "*-north":  [
+                                            {
+                                                "name":  "HorizontalOrientable",
+                                                "properties":  {
+                                                                   "dropBlockFace":  "north"
+                                                               }
+                                            },
+                                            {
+                                                "name":  "Multiblock",
+                                                "properties":  {
+                                                                   "sizex":  2,
+                                                                   "sizey":  2,
+                                                                   "sizez":  1,
+                                                                   "cposition":  {
+                                                                                     "x":  1,
+                                                                                     "y":  0,
+                                                                                     "z":  0
+                                                                                 }
+                                                               }
+                                            }
+                                        ],
+                            "*-west":  [
+                                           {
+                                               "name":  "HorizontalOrientable",
+                                               "properties":  {
+                                                                  "dropBlockFace":  "north"
+                                                              }
+                                           },
+                                           {
+                                               "name":  "Multiblock",
+                                               "properties":  {
+                                                                  "sizex":  1,
+                                                                  "sizey":  2,
+                                                                  "sizez":  2,
+                                                                  "cposition":  {
+                                                                                    "x":  0,
+                                                                                    "y":  0,
+                                                                                    "z":  0
+                                                                                }
+                                                              }
+                                           }
+                                       ],
+                            "*-south":  [
+                                            {
+                                                "name":  "HorizontalOrientable",
+                                                "properties":  {
+                                                                   "dropBlockFace":  "north"
+                                                               }
+                                            },
+                                            {
+                                                "name":  "Multiblock",
+                                                "properties":  {
+                                                                   "sizex":  2,
+                                                                   "sizey":  2,
+                                                                   "sizez":  1,
+                                                                   "cposition":  {
+                                                                                     "x":  0,
+                                                                                     "y":  0,
+                                                                                     "z":  0
+                                                                                 }
+                                                               }
+                                            }
+                                        ],
+                            "*-east":  [
+                                           {
+                                               "name":  "HorizontalOrientable",
+                                               "properties":  {
+                                                                  "dropBlockFace":  "north"
+                                                              }
+                                           },
+                                           {
+                                               "name":  "Multiblock",
+                                               "properties":  {
+                                                                  "sizex":  1,
+                                                                  "sizey":  2,
+                                                                  "sizez":  2,
+                                                                  "cposition":  {
+                                                                                    "x":  0,
+                                                                                    "y":  0,
+                                                                                    "z":  1
+                                                                                }
+                                                              }
+                                           }
+                                       ]
+                        },
+    "creativeinventory":  {
+                              "general":  [
+                                              "*-idle-north"
+                                          ],
+                              "mechanics":  [
+                                                "*-idle-north"
+                                            ]
+                          },
+    "drops":  [
+                  {
+                      "type":  "block",
+                      "code":  "temporalaspectloom:aspectloom-idle-north"
+                  }
+              ],
+    "drawtype":  "json",
+    "shapeByType":  {
+                        "*-idle-north":  {
+                                             "base":  "temporalaspectloom:block/aspectloom-static-idle",
+                                             "rotateY":  180
+                                         },
+                        "*-idle-west":  {
+                                            "base":  "temporalaspectloom:block/aspectloom-static-idle",
+                                            "rotateY":  270
+                                        },
+                        "*-idle-south":  {
+                                             "base":  "temporalaspectloom:block/aspectloom-static-idle",
+                                             "rotateY":  0
+                                         },
+                        "*-idle-east":  {
+                                            "base":  "temporalaspectloom:block/aspectloom-static-idle",
+                                            "rotateY":  90
+                                        },
+                        "*-armed-north":  {
+                                              "base":  "temporalaspectloom:block/aspectloom-static-armed",
+                                              "rotateY":  180
+                                          },
+                        "*-armed-west":  {
+                                             "base":  "temporalaspectloom:block/aspectloom-static-armed",
+                                             "rotateY":  270
+                                         },
+                        "*-armed-south":  {
+                                              "base":  "temporalaspectloom:block/aspectloom-static-armed",
+                                              "rotateY":  0
+                                          },
+                        "*-armed-east":  {
+                                             "base":  "temporalaspectloom:block/aspectloom-static-armed",
+                                             "rotateY":  90
+                                         }
+                    },
+    "texturesByType":  {
+                           "*-armed-*":  {
+                                             "bronze":  {
+                                                            "base":  "game:block/metal/plate/tinbronze"
+                                                        },
+                                             "bronzedark":  {
+                                                                "base":  "game:block/metal/plate/bismuthbronze"
+                                                            },
+                                             "brass":  {
+                                                           "base":  "game:block/metal/plate/brass"
+                                                       },
+                                             "quartzglass":  {
+                                                                 "base":  "game:block/glass/quartz"
+                                                             },
+                                             "padglow":  {
+                                                             "base":  "game:block/machine/statictranslocator/rustyglow"
+                                                         },
+                                             "dialglow":  {
+                                                              "base":  "game:block/machine/statictranslocator/rustyglow"
+                                                          },
+                                             "temporalglow":  {
+                                                                  "base":  "game:block/machine/statictranslocator/rustyglow"
+                                                              },
+                                             "rustygear":  {
+                                                               "base":  "game:block/metal/plate/iron"
+                                                           },
+                                             "redbutton":  {
+                                                               "base":  "game:block/metal/plate/copper"
+                                                           }
+                                         },
+                           "*":  {
+                                     "bronze":  {
+                                                    "base":  "game:block/metal/plate/tinbronze"
+                                                },
+                                     "bronzedark":  {
+                                                        "base":  "game:block/metal/plate/bismuthbronze"
+                                                    },
+                                     "brass":  {
+                                                   "base":  "game:block/metal/plate/brass"
+                                               },
+                                     "quartzglass":  {
+                                                         "base":  "game:block/glass/quartz"
+                                                     },
+                                     "padglow":  {
+                                                     "base":  "game:block/metal/plate/brass"
+                                                 },
+                                     "dialglow":  {
+                                                      "base":  "game:block/metal/plate/bismuthbronze"
+                                                  },
+                                     "temporalglow":  {
+                                                          "base":  "game:block/machine/statictranslocator/rustyglow"
+                                                      },
+                                     "rustygear":  {
+                                                       "base":  "game:block/metal/plate/iron"
+                                                   },
+                                     "redbutton":  {
+                                                       "base":  "game:block/metal/plate/copper"
+                                                   }
+                                 }
+                       },
+    "lightHsvByType":  {
+                           "*-armed-*":  [
+                                             32,
+                                             5,
+                                             11
+                                         ],
+                           "*":  [
+                                     0,
+                                     0,
+                                     0
+                                 ]
+                       },
+    "guiTransform":  {
+                         "translation":  {
+                                             "x":  0,
+                                             "y":  2,
+                                             "z":  0
+                                         },
+                         "rotation":  {
+                                          "x":  -22.6,
+                                          "y":  -145,
+                                          "z":  0
+                                      },
+                         "origin":  {
+                                        "x":  0.0,
+                                        "y":  1.0,
+                                        "z":  0.5
+                                    },
+                         "scale":  0.62
+                     },
+    "fpHandTransform":  {
+                            "translation":  {
+                                                "x":  0,
+                                                "y":  -0.2,
+                                                "z":  0
+                                            },
+                            "rotation":  {
+                                             "x":  0,
+                                             "y":  45,
+                                             "z":  0
+                                         },
+                            "origin":  {
+                                           "x":  0.0,
+                                           "y":  1.0,
+                                           "z":  0.5
+                                       },
+                            "scale":  0.45
+                        },
+    "tpHandTransform":  {
+                            "translation":  {
+                                                "x":  -1.1,
+                                                "y":  -0.9,
+                                                "z":  -0.6
+                                            },
+                            "rotation":  {
+                                             "x":  -15,
+                                             "y":  135,
+                                             "z":  -10
+                                         },
+                            "origin":  {
+                                           "x":  0.0,
+                                           "y":  1.0,
+                                           "z":  0.5
+                                       },
+                            "scale":  0.35
+                        },
+    "blockmaterial":  "Metal",
+    "resistance":  4.0,
+    "lightAbsorption":  0,
+    "sidesolid":  {
+                      "all":  false
+                  },
+    "sideopaque":  {
+                       "all":  false
+                   },
+    "sounds":  {
+                   "place":  "game:block/anvil",
+                   "walk":  "game:walk/stone"
+               },
+    "shapeInventory":  {
+                           "base":  "temporalaspectloom:block/aspectloom-inventory",
+                           "rotateY":  180
+                       }
+}

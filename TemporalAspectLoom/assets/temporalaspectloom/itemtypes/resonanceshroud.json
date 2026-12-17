@@ -1,0 +1,112 @@
+{
+    "code":  "resonanceshroud",
+    "maxstacksize":  4,
+    "creativeinventory":  {
+                              "general":  [
+                                              "*"
+                                          ],
+                              "mechanics":  [
+                                                "*"
+                                            ]
+                          },
+    "attributes":  {
+                       "handbook":  {
+                                        "include":  true,
+                                        "extraSections":  [
+                                                              {
+                                                                  "title":  "temporalaspectloom:resonanceshroud-handbooktitle-construct",
+                                                                  "text":  "temporalaspectloom:resonanceshroud-handbooktext-construct"
+                                                              }
+                                                          ]
+                                    }
+                   },
+    "shape":  {
+                  "base":  "temporalaspectloom:item/resonanceshroud"
+              },
+    "textures":  {
+                     "bronze":  {
+                                    "base":  "game:block/metal/plate/tinbronze"
+                                },
+                     "bronzedark":  {
+                                        "base":  "game:block/metal/plate/bismuthbronze"
+                                    },
+                     "brass":  {
+                                   "base":  "game:block/metal/plate/brass"
+                               },
+                     "quartzglass":  {
+                                         "base":  "game:block/glass/quartz"
+                                     }
+                 },
+    "guiTransform":  {
+                         "translation":  {
+                                             "x":  0,
+                                             "y":  1,
+                                             "z":  0
+                                         },
+                         "rotation":  {
+                                          "x":  -22.6,
+                                          "y":  -145,
+                                          "z":  180
+                                      },
+                         "origin":  {
+                                        "x":  0.5,
+                                        "y":  1.0,
+                                        "z":  0.5
+                                    },
+                         "scale":  0.85
+                     },
+    "fpHandTransform":  {
+                            "translation":  {
+                                                "x":  0,
+                                                "y":  -0.2,
+                                                "z":  0
+                                            },
+                            "rotation":  {
+                                             "x":  0,
+                                             "y":  -145,
+                                             "z":  0
+                                         },
+                            "origin":  {
+                                           "x":  0.5,
+                                           "y":  1.0,
+                                           "z":  0.5
+                                       },
+                            "scale":  0.55
+                        },
+    "tpHandTransform":  {
+                            "translation":  {
+                                                "x":  -0.7,
+                                                "y":  -0.8,
+                                                "z":  -0.5
+                                            },
+                            "rotation":  {
+                                             "x":  -10,
+                                             "y":  -45,
+                                             "z":  -10
+                                         },
+                            "origin":  {
+                                           "x":  0.5,
+                                           "y":  1.0,
+                                           "z":  0.5
+                                       },
+                            "scale":  0.4
+                        },
+    "groundTransform":  {
+                            "translation":  {
+                                                "x":  0,
+                                                "y":  0,
+                                                "z":  0
+                                            },
+                            "rotation":  {
+                                             "x":  0,
+                                             "y":  0,
+                                             "z":  0
+                                         },
+                            "origin":  {
+                                           "x":  0.5,
+                                           "y":  0,
+                                           "z":  0.5
+                                       },
+                            "scale":  0.5
+                        }
+}
